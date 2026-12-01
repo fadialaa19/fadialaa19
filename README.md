@@ -39,7 +39,9 @@ A full-featured platform for scholarship discovery and applications, official do
 
 ## Let’s connect
 
-Have an idea or want to collaborate? Reach me through [GitHub](https://github.com/fadialaa19) or explore [Orbit](https://orbit.laravel.cloud).
+- **WhatsApp:** [Chat with me](https://wa.me/972592116407)
+- **Instagram:** [@fad.h21](https://www.instagram.com/fad.h21/)
+- **GitHub:** [fadialaa19](https://github.com/fadialaa19)
 
 ---
 
